@@ -1,0 +1,7 @@
+https://mannatthemes.com/metrica/default/crypto-index.html
+
+setting: <i class="fa-solid fa-gear"></i>
+pause: <i class="fa-solid fa-pause"></i>
+
+fb: <i class="fa-brands fa-facebook-f"></i>
+twitter: <i class="fa-brands fa-twitter"></i>

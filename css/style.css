@@ -1,0 +1,74 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    /* border: 1px solid red; */
+}
+/* root css */
+:root{
+    --bg-color: #0b51b7;
+    --icon-width: 40px;
+    --icon-height: 40px;
+}
+.text-muted{
+    color: #7081b9!important;
+}
+/* layout css */
+.sidebar{
+    width: 260px;
+    z-index: 1000;
+}
+.sidebar1{
+    width: 40%;
+    z-index: 1000;
+}
+header{
+    left: 260px;
+    width: calc(100% - 260px);
+    height: 70px;
+    z-index: 999;
+}
+.icon-sidebar{
+    width: 60px;
+}
+main{
+    margin-left: 260px;
+    width: calc(100% - 260px);
+}
+.icon-wrapper a{
+    width: 40px;
+    height: 20px;
+}
+.nav-icon{
+    border-radius: 50%;
+}
+.fs-12{
+    font-size: 12px;
+}
+.fs-13{
+    font-size: 13px;
+}
+.fs-14{
+    font-size: 14px;
+}
+.bg-soft-secondary {
+    background-color: rgba(112, 129, 185, .08) !important;
+    color: #7081b9 !important;
+}
+.activity hr{
+    margin: 0;
+}
+.navbar-toggler:focus{
+    box-shadow: none;
+}
+.btn:hover, .btn:focus-visible, .btn:first-child:active{
+    --bs-btn-hover-bg: transparent;
+    color: gray;
+    background-color: var(--bs-btn-hover-bg);
+}
+/* second-page css */
+
+/* third page css */
+
+/* fourth page css */
+
